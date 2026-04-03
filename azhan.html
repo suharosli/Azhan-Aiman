@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday ❤️</title>
+<style>
+
+/* BODY & BACKGROUND */
+body {
+    margin: 0;
+    font-family: 'Times New Roman', serif;
+    background-image: url("wallpaper7.jpg");  
+    background-repeat: no-repeat;
+    background-position: center center;       
+    background-size: cover;                   
+    background-attachment: fixed;            
+    color: #e0e7ff;  /* light text for dark background */                         
+    overflow-x: hidden;
+}
+
+/* HEADER */
+nav {
+    background: url("header2.jpg") no-repeat center center;
+    background-size: cover;
+    padding: 35px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    font-weight: bold;
+    color: #1e3a8a;  /* dark blue text for pastel blue header */
+    text-align: center;
+}
+
+nav::after {
+    content: none;
+}
+
+.special-text {
+    animation: glowText 3s ease-in-out infinite alternate;
+}
+
+@keyframes glowText {
+    from { text-shadow: 0 0 5px #e0e7ff, 0 0 10px #93c5fd; }
+    to { text-shadow: 0 0 15px #fff, 0 0 25px #93c5fd; }
+}
+
+/* CONTAINER */
+.container {
+    text-align: center;
+    padding: 20px 50px;
+}
+
+/* HEADING */
+h1 {
+    font-size: 45px;
+    margin-top: 40px;
+    color: #e0e7ff;
+}
+
+/* CARD */
+.card {
+    background: rgba(0, 38, 77, 0.85); /* dark navy blue for boxes */
+    padding: 30px;
+    margin: 30px auto;
+    border-radius: 20px;
+    width: 70%;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.7);
+    color: #e0e7ff; /* light text inside cards */
+}
+
+/* BUTTON */
+button {
+    background: #1e40af; /* dark blue button */
+    color: #e0e7ff; 
+    border: none;
+    padding: 8px 18px; 
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover { background: #2563eb; color: #f0f9ff; }
+
+/* FLOATING HEARTS */
+.heart {
+    position: fixed;
+    bottom: 0;
+    font-size: 20px;
+    animation: floatUp 5s linear infinite;
+}
+
+@keyframes floatUp {
+    from { transform: translateY(0); opacity: 1; }
+    to { transform: translateY(-800px); opacity: 0; }
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea {
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #2563eb;
+    background: #1e3a8a;
+    color: #e0e7ff;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 35px 20px; 
+    background: url("header2.jpg") no-repeat center center;
+    background-size: cover;
+    color: #1e3a8a;
+}
+
+/* PHOTO SLIDER */
+.carousel {
+    width: 90%;
+    max-width: 1000px;
+    overflow: hidden;
+    border-radius: 15px;
+    margin: 20px auto;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.7);
+    background: rgba(0, 38, 77, 0.7); /* dark navy blue slider */
+}
+
+.image-container {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 220px; 
+    gap: 10px;
+    animation: slide 30s linear infinite;
+}
+
+.image-container img {
+    width: 220px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+@keyframes slide {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-3560px); }
+}
+
+/* PLAY BUTTON */
+#playMusicButton { margin: 15px auto; display: inline-block; }
+
+/* 🔥 NEW CANVAS STYLE */
+#loveCanvas {
+    width: 100%;
+    height: 300px;
+    display: block;
+    border-radius: 15px;
+    background: black;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="special-text">Special For Azhan Aiman &lt;3</div>
+</nav>
+
+<div class="container">
+
+<button id="playMusicButton">Play Music <3</button>
+
+<div class="carousel">
+<div class="image-container">
+<img src="azhan1.jpg">
+<img src="azhan2.jpg">
+<img src="azhan3.jpg">
+<img src="azhan4.jpg">
+<img src="azhan5.jpg">
+<img src="azhan6.jpg">
+<img src="azhan7.jpg">
+<img src="azhan8.jpg">
+<img src="azhan9.jpg">
+<img src="azhan10.jpg">
+<img src="azhan11.jpg">
+<img src="azhan12.jpg">
+<img src="azhan13.jpg">
+<img src="azhan14.jpg">
+<img src="azhan15.jpg">
+<img src="azhan1.jpg">
+<img src="azhan2.jpg">
+<img src="azhan3.jpg">
+<img src="azhan4.jpg">
+<img src="azhan5.jpg">
+</div>
+</div>
+
+<h1>Happy Birthday Azhan Aiman <3</h1>
+
+<!-- 💌 OPEN MESSAGE -->
+<div class="card">
+<p>You are my peace and my happiness 🤍</p>
+<button onclick="showMessage()">Open Message 💌</button>
+<p id="msg" style="display:none; text-align: justify; line-height: 1.6; font-size: 16px; color: #e0e7ff;">
+Happy Birthday My Fav Person &lt;3. I pray that you are always blessed with unexpected and endless blessings. May you have good health, a long life, and continue to be a source of goodness for everyone around you. May Allah bless you always, and I hope you achieve all your dreams and receive everything you wish for. I love you always. Please stay with me until the end. I hope you accept me with all my flaws. If one day we are not okay, I hope you don’t choose to leave. But if you meet someone better just go on, just tell me the truth, and I will accept it. Even if we don’t meet often or don’t have much time to call or chat, I hope there is no deception between us, because I love you so much. Please let me know if you’re not okay. Tell me everything about yourself so that I feel important to you. Thank you for all your kindness, and thank you for loving me. I really hope I am the only one you love, and that our time together is never wasted. I hope our love never fades. I pray that Allah guides and eases our path. I truly hope you are the one, and that everything ends with happiness blessed by Allah. May we always improve ourselves day by day, so that when we unite, we meet as our best versions and can build the happiest life together. Aamiin Ya Rabb. I always pray that we will be together forever. I hope you never get bored with me. Let’s let time build us, not break us, and may the love we share grow stronger than anything.
+</p>
+</div>
+
+<!-- ✅ UPDATED SPECIAL SECTION -->
+<div class="card">
+<h2>🤍🤍🤍</h2>
+<canvas id="loveCanvas"></canvas>
+</div>
+
+<!-- FORM SENT AUTOMATICALLY USING EMAILJS -->
+<div class="card">
+<h2>Sending You A Little Love! Please Drop Me Your Address💌</h2>
+<form id="loveForm">
+<input type="text" name="user_name" placeholder="Your Name" required>
+<input type="email" name="user_email" placeholder="Your Email" required>
+<textarea name="user_address" placeholder="Your Address 💗" required></textarea>
+<button type="submit">Send 💌</button>
+</form>
+<p id="formMsg" style="color: #e0e7ff; margin-top: 10px;"></p>
+</div>
+
+</div>
+
+<footer>
+© 2026 Suha Rosli. All Rights Reserved.
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+function showMessage() { document.getElementById("msg").style.display = "block"; }
+
+const audio = new Audio("music1.mpeg");
+audio.loop = true;
+const playBtn = document.getElementById("playMusicButton");
+playBtn.addEventListener("click", () => {
+if (audio.paused) { audio.play(); playBtn.textContent = "Pause Music <3"; } 
+else { audio.pause(); playBtn.textContent = "Play Music <3"; }
+});
+
+/* 💖 HEART CANVAS ANIMATION */
+const canvas = document.getElementById("loveCanvas");
+const ctx = canvas.getContext("2d");
+canvas.width = canvas.offsetWidth; canvas.height = 300;
+let hearts = [];
+class Heart { constructor() { this.x = Math.random()*canvas.width; this.y=canvas.height; this.size=Math.random()*15+8; this.speed=Math.random()*1+0.5; this.opacity=Math.random(); }
+draw() { ctx.globalAlpha=this.opacity; ctx.fillStyle="pink"; ctx.beginPath(); ctx.moveTo(this.x,this.y);
+ctx.bezierCurveTo(this.x-this.size,this.y-this.size,this.x-this.size*2,this.y+this.size/2,this.x,this.y+this.size);
+ctx.bezierCurveTo(this.x+this.size*2,this.y+this.size/2,this.x+this.size,this.y-this.size,this.x,this.y); ctx.fill(); }
+update() { this.y-=this.speed; this.opacity-=0.002; } }
+function animate() { ctx.clearRect(0,0,canvas.width,canvas.height);
+if(hearts.length<50){ hearts.push(new Heart()); }
+hearts.forEach((heart,i)=>{ heart.update(); heart.draw(); if(heart.opacity<=0) hearts.splice(i,1); });
+ctx.globalAlpha=1; ctx.fillStyle="#e0e7ff"; ctx.font="bold 16px Arial"; ctx.textAlign="center";
+ctx.fillText("the longer I'm with you", canvas.width/2, 140);
+ctx.fillText("the more I love you", canvas.width/2, 170);
+requestAnimationFrame(animate); }
+animate();
+
+/* FLOATING HEARTS */
+setInterval(()=>{ const heart=document.createElement("div"); heart.className="heart"; heart.innerHTML="🤍"; heart.style.left=Math.random()*100+"vw"; document.body.appendChild(heart); setTimeout(()=>heart.remove(),5000); },500);
+
+/* EMAILJS FORM SENDING */
+emailjs.init("YOUR_PUBLIC_KEY"); // replace with your EmailJS public key
+document.getElementById("loveForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    emailjs.send("YOUR_SERVICE_ID","YOUR_TEMPLATE_ID",{
+        user_name: this.user_name.value,
+        user_email: this.user_email.value,
+        user_address: this.user_address.value,
+        to_email: "nurulnasuharosli11@gmail.com"
+    }).then(() => {
+        document.getElementById("formMsg").textContent = "Thank you! Your message has been sent 💌";
+        this.reset();
+    }, (err) => {
+        document.getElementById("formMsg").textContent = "Oops... something went wrong 😢";
+        console.error(err);
+    });
+});
+</script>
+
+</body>
+</html>
